@@ -18,4 +18,4 @@ Tools: [`create-mythos-app`](https://github.com/Mythos-HQ/create-mythos-app) · 
 
 Found a mistake? Open an issue or a pull request. Security issues go through [SECURITY.md](https://github.com/Mythos-HQ/.github/blob/main/SECURITY.md).
 
-Docs are licensed CC BY 4.0 and code samples are MIT; see [LICENSE.md](LICENSE.md).
+© 2026 Sabien Brown (doing business as Mythos). Docs are licensed CC BY 4.0 and code samples are MIT; see [LICENSE.md](LICENSE.md).
